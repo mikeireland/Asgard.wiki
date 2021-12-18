@@ -1,0 +1,1 @@
+The input beam size in the VLTI is 18mm, with a 200mm beam height (VLT-ICD-ESO-15000-4824). However, this beam size can be reduced so long as Fresnel diffraction does not become a significant issue. 
