@@ -6,3 +6,8 @@ Key Topics have their own pages:
 * [Dispersion Compensation](https://github.com/mikeireland/Asgard/wiki/Dispersion-Compensation)
 * [Pupil and Image Alignment](https://github.com/mikeireland/Asgard/wiki/Alignment)
 
+## Requirements
+
+Number | Requirement | Notes
+---|---|---
+1001 | Asgard must enable BIFROST or VIKiNG operation without entering the lab | 
