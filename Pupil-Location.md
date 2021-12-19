@@ -6,5 +6,5 @@ In the early days of Asgard discussions, the deformable mirrors were only to be 
 
 Assuming therefore that the DM has to be correctly conjugated, we can consider optical designs that would enable this within the 1500mm width of the AMBER table. A relevant design is given below for a 14mm Asgard beam size and 125mm Asgard beam height, assuming a 4mm pupil size on a BM deformable mirror. Note that this arrangement does not work for beam sizes more than 6mm without an additional fold mirror.
 
-[[/images/bc.pdf|Image of beam compressor.]]
+[[https://github.com/mikeireland/Asgard/images/bc.pdf|Image of beam compressor.]]
 
